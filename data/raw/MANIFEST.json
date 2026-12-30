@@ -1,0 +1,126 @@
+{
+ "2019/honhyo_2019.csv": {
+  "bytes": 69767380,
+  "sha256": "b1a493c268a576faccbdced90ac1762776441f83a3307415bd5b297d45ea32c9"
+ },
+ "2019/hojuhyo_2019.csv": {
+  "bytes": 3914474,
+  "sha256": "3f45907e6c5fa657df9651168ec70b4ade2c8cae90abdb2a8e40d27e085425e6"
+ },
+ "2019/kosokuhyo_2019.csv": {
+  "bytes": 404582,
+  "sha256": "a6833b0fdf4f8d818c49d22a2a71c5298934f661068f0fe4489be158347400d9"
+ },
+ "2019/codebook_2019.pdf": {
+  "bytes": 518914,
+  "sha256": "da66ef6cce8020fab43f4231963730b015148f8460c21c777fe25bb4b5692f29"
+ },
+ "2020/honhyo_2020.csv": {
+  "bytes": 56580583,
+  "sha256": "cdf3f78e9965b9739f280c77510b3223bccb9751545249cb2638bcbc458146ef"
+ },
+ "2020/hojuhyo_2020.csv": {
+  "bytes": 2918798,
+  "sha256": "5b60cef73a38e4bd7756f92745f4299f1673381912ccbc4400e217e180749805"
+ },
+ "2020/kosokuhyo_2020.csv": {
+  "bytes": 265217,
+  "sha256": "b392fb4a90ccfed264a65439a041bede011ca4c66540b4594e4e1d01bc33f182"
+ },
+ "2020/codebook_2020.pdf": {
+  "bytes": 528746,
+  "sha256": "6cc537354e361a98635b9c48748dae3969b99ffac7969a9e5f81ddb91cc2fd0f"
+ },
+ "2021/honhyo_2021.csv": {
+  "bytes": 55851877,
+  "sha256": "c545a277190b323e7de17f14b6258708f7d5beb06ded98960efd81dacd518f17"
+ },
+ "2021/hojuhyo_2021.csv": {
+  "bytes": 2758726,
+  "sha256": "5fceec6ee1741ccde235ac4a7e9be0eec59b8b2cf95ed63d68896765317eb481"
+ },
+ "2021/kosokuhyo_2021.csv": {
+  "bytes": 277415,
+  "sha256": "ec194c0504b09ed84b1f24ccbf02771868c312ba9b5425099f317a7be0a00af4"
+ },
+ "2021/codebook_2021.pdf": {
+  "bytes": 1506023,
+  "sha256": "493eea2d7bd8085a19fc7387faec71cc02ce048d6d0ab38d52765b0961c32f2a"
+ },
+ "2022/honhyo_2022.csv": {
+  "bytes": 64380819,
+  "sha256": "b0339cfba349be795ecd709ebbbf686b398aeb47542a8a9bd86e1ab4d27bc8f7"
+ },
+ "2022/hojuhyo_2022.csv": {
+  "bytes": 2885954,
+  "sha256": "20dc7005499f07570f821041eae13d6fbac7b58617f9cee0eeb70d9bf3df31bf"
+ },
+ "2022/kosokuhyo_2022.csv": {
+  "bytes": 305585,
+  "sha256": "e9347793ac0c7f8eb6d38b94556de3ced8f31ee728e3c03ec3ca8069781e9827"
+ },
+ "2022/codebook_2022.pdf": {
+  "bytes": 1041508,
+  "sha256": "cfae236b1ce6f13332a2ae8dfe9d50929ad324af5ea1565269d4ca7cf13742af"
+ },
+ "2023/honhyo_2023.csv": {
+  "bytes": 65898293,
+  "sha256": "786f33a65e38b44cd63638ce7853eb8c448898b7e765c7002e300d07d429d672"
+ },
+ "2023/hojuhyo_2023.csv": {
+  "bytes": 3017131,
+  "sha256": "637533f1a508fb6e644951eaf85b8e6aa994d74c1c712f7e2fec2e11d50f1292"
+ },
+ "2023/kosokuhyo_2023.csv": {
+  "bytes": 341711,
+  "sha256": "eb599ba574ed96af96fb308199f0c92acdaa85ae53025c9ae198d2ffa88a70e1"
+ },
+ "2023/codebook_2023.pdf": {
+  "bytes": 633060,
+  "sha256": "7f89a0925c6ad869ffa70f4d4d6a4e1f661448401c0676c8831d989f62c2045a"
+ },
+ "2023/codebook_2023.xlsx": {
+  "bytes": 358589,
+  "sha256": "cad989f4426f43415e16a2ed04e3fa91c8463b55ef79df91e8df91f64d2998b2"
+ },
+ "2024/honhyo_2024.csv": {
+  "bytes": 62252803,
+  "sha256": "b1d91bb65daaa3554026fcdc6426f7440356018fc0e6e18042c40ff9f54ac2f5"
+ },
+ "2024/hojuhyo_2024.csv": {
+  "bytes": 2818462,
+  "sha256": "7494aaa22480c4d4148ac8c4fdc319b8c27b7c65d4b9c5f4af9e9269c5f37a1c"
+ },
+ "2024/kosokuhyo_2024.csv": {
+  "bytes": 333989,
+  "sha256": "dd66d817f9814c34fab1f7f91c67267d6f8f821e41a2009134a5fea6f07778aa"
+ },
+ "2024/codebook_2024.pdf": {
+  "bytes": 1043127,
+  "sha256": "24c1d76be491aa1b548fa44d3d1125fbf36dec4db3b0a48803303e8c72c403dd"
+ },
+ "2024/codebook_2024.xlsx": {
+  "bytes": 334659,
+  "sha256": "bf42ee25f8db17533d299464eb268dd6d3246bdcd63dce7f475912714034b837"
+ },
+ "2025/honhyo_2025.csv": {
+  "bytes": 61424195,
+  "sha256": "aad9afb4e6f9dac6e503f4c8252c018f5f27ab498024503084b17c07bc2ee730"
+ },
+ "2025/hojuhyo_2025.csv": {
+  "bytes": 2718070,
+  "sha256": "8c58abc375927e378e449b3e2b3848851400b884a5234ce65c2c7904af455166"
+ },
+ "2025/kosokuhyo_2025.csv": {
+  "bytes": 322109,
+  "sha256": "5a91f04ddcd627aa17b20430c1a531d2696be2cc34f0a3d3193a30bfba021e58"
+ },
+ "2025/codebook_2025.pdf": {
+  "bytes": 607565,
+  "sha256": "c79c11291d7de5cb73f2bced05470f68a8e509d6390ce9b92500f5dbe7254df7"
+ },
+ "2025/codebook_2025.xlsx": {
+  "bytes": 364559,
+  "sha256": "d46c0cb8d470e0dcb06be123223ba534fc175b5b9d9d029458656811aa826067"
+ }
+}

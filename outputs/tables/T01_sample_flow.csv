@@ -1,0 +1,5 @@
+step,rows,crashes
+"Police-recorded injury crashes, 2019-2025",2182298,
+"Rider involvements (party A or B, bicycle or e-assist)",515785,495165.0
+"  with valid rider injury code (1, 2 or 4)",515785,495165.0
+  with known rider age band (analysis sample),515785,495165.0

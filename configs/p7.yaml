@@ -1,0 +1,31 @@
+# P7 configuration, fixed before any outcome model was fitted (November 10, 2026).
+seed: 20261110
+years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+split:
+  train: [2019, 2020, 2021, 2022, 2023]
+  valid: [2024]
+  test: [2025]
+aipw:
+  folds: 5
+  trim: [0.01, 0.99]
+  trim_sensitivity: [0.05, 0.95]
+lgbm_nuisance:          # fixed, not tuned on outcomes
+  n_estimators: 600
+  learning_rate: 0.03
+  num_leaves: 31
+  min_child_samples: 100
+  subsample: 0.8
+  subsample_freq: 1
+  colsample_bytree: 0.8
+  reg_lambda: 1.0
+  verbose: -1
+lgbm_predict_grid:      # tuned on 2024 validation log loss only
+  learning_rate: [0.02, 0.05]
+  num_leaves: [15, 31, 63]
+  min_child_samples: [50, 200]
+catboost_predict:
+  iterations: 3000
+  learning_rate: 0.03
+  depth: 6
+  early_stopping_rounds: 200
+bootstrap_reps: 1000

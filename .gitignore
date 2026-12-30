@@ -1,0 +1,12 @@
+# raw and processed data are downloaded / rebuilt by the pipeline
+data/raw/*
+!data/raw/MANIFEST.json
+data/processed/
+outputs/models/
+outputs/figures/tiff/
+outputs/figures/svg/
+manuscript/
+catboost_info/
+__pycache__/
+*.pyc
+.DS_Store
